@@ -1,0 +1,12 @@
+{
+  "name": "lab-repro-auditor",
+  "version": "2.0.0",
+  "description": "确定性规格—日志对齐的课程实验复现诊断助手：指出缺失步骤并逐行标注判断依据",
+  "main": "src/core/index.js",
+  "scripts": {
+    "test": "node tests/benchmark.js && node tests/verify.js",
+    "benchmark": "node tests/benchmark.js",
+    "verify": "node tests/verify.js"
+  },
+  "license": "MIT"
+}

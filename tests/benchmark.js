@@ -2,8 +2,8 @@
  * 回归基准：10 个确定性用例，覆盖自由文本/结构化规格、预处理、禁止项、依赖图、顺序提醒与幂等。
  * 说明：这是回归测试集，不是统计意义上的泛化评估集（见回答中的说明）。
  */
-const E = require('./engine.js');
-const S = require('./samples.js');
+const E = require('../src/core/index.js');
+const S = require('../src/data/samples.js');
 
 const jsonSpec = JSON.parse(S.specJSON);
 const marked = S.structured.log;

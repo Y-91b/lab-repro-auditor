@@ -1,6 +1,6 @@
 /** 自动化验证脚本：直接用 Node 调用引擎，核对成功/失败样例的解析与判定 */
-const E = require('./engine.js');
-const S = require('./samples.js');
+const E = require('../src/core/index.js');
+const S = require('../src/data/samples.js');
 
 console.log('=== 解析出的步骤规格 ===');
 E.parseSpec(S.spec).forEach(function (s) {
